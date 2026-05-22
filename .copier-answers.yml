@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier
+_commit: 4c0400f
+_src_path: ./django-template/
+project_module: django_project
+project_name: django_project
+ts_integration: true
+use_feature_toggles: true
+use_htmx: true
+user_email: hey@karimoff.me
+user_name: karimoff
